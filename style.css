@@ -145,7 +145,8 @@ header {
 }
 
 .hero-content {
-    flex: 1;
+    flex: 1 1 100%;
+    max-width: 100%;
 }
 
 .small-heading,
