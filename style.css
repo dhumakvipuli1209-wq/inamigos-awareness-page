@@ -144,48 +144,37 @@ header {
     text-align: center;
 }
 
-.hero-content {
-    flex: 0 1 900px;
+.hero .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 0 1 1000px;
     width: 100%;
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
+    text-align: center;
 }
 
-.hero-description {
+.hero .hero-content h1,
+.hero .hero-content .small-heading,
+.hero .hero-content .hero-description {
+    width: 100%;
+    text-align: center;
+}
+
+.hero .hero-content .hero-description {
+    max-width: 520px;
     margin-left: auto;
     margin-right: auto;
 }
 
-.hero-buttons {
+.hero .hero-buttons {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-}
-
-.small-heading,
-.section-label {
-    color: var(--olive);
-    font-weight: 700;
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-
-.hero h1 {
-    font-size: 48px;
-    line-height: 1.25;
-    margin-bottom: 20px;
-    color: var(--dark-green);
-}
-
-.hero h1 span {
-    color: var(--olive);
-}
-
-.hero-description {
-    color: #666;
-    max-width: 520px;
+    width: 100%;
 }
 
 .hero-image {
@@ -201,6 +190,8 @@ header {
 
 
 /* ABOUT SECTION */
+
+
 
 .section-padding {
     padding: 75px 7%;
